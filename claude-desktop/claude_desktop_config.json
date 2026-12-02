@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "specstream": {
+      "command": "uvx",
+      "args": ["specstream-mcp-stdio"],
+      "env": {
+        "SPECSTREAM_API_KEY": "your_specstream_key"
+      }
+    }
+  }
+}
