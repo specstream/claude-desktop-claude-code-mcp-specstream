@@ -35,7 +35,7 @@ No command may call `authorize_capacity_work` on its own: a paid list starts onl
 
 ## Claude Desktop
 
-**With a connector (OAuth).** Settings, Connectors, Add custom connector, then paste `https://api.specstream.ai/mcp` and sign in with your SpecStream account. The same connector then works in Claude on the web and on mobile.
+**With a connector (OAuth).** Settings, Connectors, Add custom connector, then paste `https://api.specstream.ai/mcp` and sign in with your SpecStream account.
 
 **With the config file (API key).** Merge [`claude-desktop/claude_desktop_config.json`](claude-desktop/claude_desktop_config.json) into Claude Desktop's config (Settings, Developer, Edit Config), put your key in place of `your_specstream_key`, and restart Claude Desktop.
 
